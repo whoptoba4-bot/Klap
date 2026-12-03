@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lavender-50: #FAF8FD;
+  --color-lavender-100: #F4EFFA;
+  --color-lavender-200: #E7DCF5;
+  --color-lavender-300: #D3BFEB;
+  --color-lavender-400: #B799D8;
+  --color-lavender-500: #9B7EBD;
+  --color-lavender-600: #7D5FA1;
+  --color-lavender-700: #624882;
+  --color-lavender-800: #4B3664;
+  --color-lavender-900: #3B284C;
+  --color-lavender-950: #261833;
+
+  --color-blush-50: #FDF8FA;
+  --color-blush-100: #F8E8EE;
+  --color-blush-200: #F2D1DE;
+
+  --font-arabic: "Cairo", "Tajawal", sans-serif;
+  --font-brand: "Playfair Display", serif;
+  --font-sans-en: "Plus Jakarta Sans", sans-serif;
+
+  --shadow-soft: 0 10px 40px -10px rgba(59, 40, 76, 0.08);
+  --shadow-glow: 0 12px 32px -4px rgba(155, 126, 189, 0.35);
+  --shadow-stick: 0 25px 50px -12px rgba(59, 40, 76, 0.25);
+}
+
+@utility font-sansEn {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+  color: #3B284C;
+  background-color: #FAF8FD;
+  overflow-x: hidden;
+}
+
+/* Floating Animation for Hero Badges & Product */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes floatDelayed {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+.animate-float {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+.animate-float-delayed {
+  animation: floatDelayed 5s ease-in-out 1.5s infinite;
+}
+
+/* Realistic CSS Stick Mockup Lighting */
+.stick-cylinder {
+  background: linear-gradient(90deg, #9C7EBD 0%, #C6ACE3 28%, #B494D6 65%, #8C6DAE 100%);
+  box-shadow: inset -6px 0 14px rgba(59, 40, 76, 0.22), inset 6px 0 12px rgba(255, 255, 255, 0.35);
+}
+.stick-balm {
+  background: linear-gradient(90deg, #E8E3D5 0%, #FAF7EE 35%, #F2EDE0 70%, #DCD5C3 100%);
+  box-shadow: inset 0 4px 8px rgba(255,255,255,0.8), 0 4px 10px rgba(59,40,76,0.1);
+}
+.stick-cap {
+  background: linear-gradient(90deg, #9778B8 0%, #C2A7E0 30%, #AE8ED0 70%, #8566A6 100%);
+  box-shadow: 0 15px 30px rgba(59, 40, 76, 0.2), inset 0 3px 8px rgba(255, 255, 255, 0.45);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4EFFA;
+}
+::-webkit-scrollbar-thumb {
+  background: #B799D8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9B7EBD;
+}

@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derma Daily | ستيك علاج الحبوب الفوري - تهدئة. تجفيف. صفاء.</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo & Tajawal for Arabic, Playfair Display & Plus Jakarta Sans for Brand -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        lavender: {
+                            50: '#FAF8FD',
+                            100: '#F4EFFA',
+                            200: '#E7DCF5',
+                            300: '#D3BFEB',
+                            400: '#B799D8',
+                            500: '#9B7EBD',
+                            600: '#7D5FA1',
+                            700: '#624882',
+                            800: '#4B3664',
+                            900: '#3B284C',
+                        },
+                        blush: {
+                            50: '#FDF8FA',
+                            100: '#F8E8EE',
+                            200: '#F2D1DE',
+                        }
+                    },
+                    fontFamily: {
+                        arabic: ['Cairo', 'Tajawal', 'sans-serif'],
+                        brand: ['Playfair Display', 'serif'],
+                        sansEn: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(59, 40, 76, 0.08)',
+                        'glow': '0 12px 32px -4px rgba(155, 126, 189, 0.35)',
+                        'stick': '0 25px 50px -12px rgba(59, 40, 76, 0.25)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+            color: #3B284C;
+            background-color: #FAF8FD;
+            overflow-x: hidden;
+        }
+
+        /* Floating Animation for Hero Badges & Product */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        @keyframes floatDelayed {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatSlow 4.5s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: floatDelayed 5s ease-in-out 1.5s infinite;
+        }
+
+        /* Realistic CSS Stick Mockup Lighting */
+        .stick-cylinder {
+            background: linear-gradient(90deg, #9C7EBD 0%, #C6ACE3 28%, #B494D6 65%, #8C6DAE 100%);
+            box-shadow: inset -6px 0 14px rgba(59, 40, 76, 0.22), inset 6px 0 12px rgba(255, 255, 255, 0.35);
+        }
+        .stick-balm {
+            background: linear-gradient(90deg, #E8E3D5 0%, #FAF7EE 35%, #F2EDE0 70%, #DCD5C3 100%);
+            box-shadow: inset 0 4px 8px rgba(255,255,255,0.8), 0 4px 10px rgba(59,40,76,0.1);
+        }
+        .stick-cap {
+            background: linear-gradient(90deg, #9778B8 0%, #C2A7E0 30%, #AE8ED0 70%, #8566A6 100%);
+            box-shadow: 0 15px 30px rgba(59, 40, 76, 0.2), inset 0 3px 8px rgba(255, 255, 255, 0.45);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F4EFFA;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #B799D8;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #9B7EBD;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-lavender-300 selection:text-lavender-900 pb-20 md:pb-0">
+
+    <!-- 1. Sticky Announcement Bar -->
+    <div class="bg-lavender-900 text-white text-xs sm:text-sm py-2.5 px-4 text-center font-medium relative z-50">
+        <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 flex-wrap">
+            <span class="inline-block w-2 h-2 rounded-full bg-pink-300 animate-ping"></span>
+            <span>عرض لفترة محدودة! توصيل سريع لجميع محافظات مصر + الدفع عند الاستلام 🚚✨</span>
+        </div>
+    </div>
+
+    <!-- 2. Navbar -->
+    <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-lavender-200/70 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-2xl bg-lavender-100 border border-lavender-300 flex items-center justify-center text-lavender-700 group-hover:bg-lavender-500 group-hover:text-white transition-colors">
+                        <!-- Minimalist Leaf SVG matching packaging -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20c0-6-4-11-9-12 0 6 4 11 9 12z"/>
+                            <path d="M12 20c0-5 3.5-9 8-10 0 5-3.5 9-8 10z"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col text-right">
+                        <span class="font-brand text-xl sm:text-2xl font-bold tracking-tight text-lavender-900 leading-none" dir="ltr">Derma Daily</span>
+                        <span class="text-[11px] text-lavender-600 font-semibold mt-0.5">عناية يومية نقية لبشرتك</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-bold text-lavender-800">
+                    <a href="#problem-solution" class="hover:text-lavender-500 transition-colors">ليه Derma Daily؟</a>
+                    <a href="#benefits" class="hover:text-lavender-500 transition-colors">المميزات</a>
+                    <a href="#ingredients" class="hover:text-lavender-500 transition-colors">المكونات</a>
+                    <a href="#how-to-use" class="hover:text-lavender-500 transition-colors">طريقة الاستخدام</a>
+                    <a href="#reviews" class="hover:text-lavender-500 transition-colors">آراء البنات</a>
+                    <a href="#faq" class="hover:text-lavender-500 transition-colors">الأسئلة الشائعة</a>
+                </nav>
+
+                <!-- Desktop CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#order-section" class="hidden sm:inline-flex items-center gap-2 bg-lavender-900 hover:bg-lavender-700 text-white text-sm font-bold px-5 py-2.5 rounded-full shadow-md hover:shadow-glow transition-all transform hover:-translate-y-0.5">
+                        <span>اطلبيه الآن</span>
+                        <span class="bg-lavender-500/40 text-white text-xs px-2 py-0.5 rounded-full">200 ج.م</span>
+                    </a>
+
+                    <!-- Mobile Hamburger Button -->
+                    <button id="mobile-menu-btn" aria-label="القائمة" class="md:hidden p-2.5 rounded-xl bg-lavender-100 text-lavender-900 hover:bg-lavender-200 transition-colors">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-lavender-200 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#problem-solution" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-bold text-lavender-900 hover:bg-lavender-100">ليه Derma Daily؟</a>
+            <a href="#benefits" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-bold text-lavender-900 hover:bg-lavender-100">المميزات</a>
+            <a href="#ingredients" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-bold text-lavender-900 hover:bg-lavender-100">المكونات الفعالة</a>
+            <a href="#how-to-use" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-bold text-lavender-900 hover:bg-lavender-100">طريقة الاستخدام</a>
+            <a href="#reviews" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-bold text-lavender-900 hover:bg-lavender-100">آراء البنات</a>
+            <a href="#faq" class="mobile-nav-link block py-2.5 px-3 rounded-xl font-bold text-lavender-900 hover:bg-lavender-100">الأسئلة الشائعة</a>
+            <div class="pt-2">
+                <a href="#order-section" class="mobile-nav-link block w-full text-center bg-lavender-900 text-white font-bold py-3 rounded-xl shadow-md">
+                    اطلبيه الآن بـ 200 جنيه مصري
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Hero Section -->
+    <section class="relative pt-8 pb-16 sm:pt-14 sm:pb-24 overflow-hidden bg-gradient-to-b from-lavender-100/80 via-blush-50 to-lavender-50">
+        <!-- Soft Decorative Blobs -->
+        <div class="absolute top-10 right-[-10%] w-72 h-72 bg-lavender-300/30 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 left-[-10%] w-80 h-80 bg-blush-200/40 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+                
+                <!-- Right Column: Persuasive Copy -->
+                <div class="lg:col-span-7 text-center lg:text-right space-y-6">
+                    <!-- Slogan Pill -->
+                    <div class="inline-flex items-center gap-2 bg-white border border-lavender-200 px-4 py-1.5 rounded-full shadow-sm">
+                        <span class="text-xs sm:text-sm font-extrabold text-lavender-600 tracking-wide" dir="ltr">Calm. Dry. Clear.</span>
+                        <span class="text-lavender-300">|</span>
+                        <span class="text-xs sm:text-sm font-bold text-lavender-900">تهدئة. تجفيف. صفاء.</span>
+                    </div>
+
+                    <!-- Main Headline -->
+                    <h1 class="text-3xl sm:text-5xl lg:text-[3.25rem] font-black text-lavender-900 leading-[1.22]">
+                        ودّعي الحبوب المفاجئة في أسرع وقت..
+                        <span class="text-transparent bg-clip-text bg-gradient-to-l from-lavender-600 to-lavender-500 block sm:inline">بدون التهاب ولا آثار!</span>
+                    </h1>
+
+                    <!-- Subheadline -->
+                    <p class="text-base sm:text-lg text-lavender-800/90 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-medium">
+                        ستيك <strong class="font-brand text-lavender-900">Derma Daily</strong> الموضعي بتركيبة <span class="underline decoration-lavender-400 decoration-2 font-bold">حمض الساليسيليك + زيت شجرة الشاي + النياسيناميد B3</span> يستهدف الحباية مباشرة، يهدّي الاحمرار فوراً، ويجففها بنظافة تامة من غير ما تلمسي وشك بإيدك.
+                    </p>
+
+                    <!-- Price & Offer Highlight Box -->
+                    <div class="bg-white/90 backdrop-blur-sm border border-lavender-200 rounded-3xl p-4 sm:p-5 max-w-xl mx-auto lg:mx-0 shadow-soft flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div class="flex items-center gap-3">
+                            <div class="bg-lavender-100 text-lavender-700 w-12 h-12 rounded-2xl flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-tag text-xl"></i>
+                            </div>
+                            <div class="text-right">
+                                <div class="flex items-baseline gap-2">
+                                    <span class="text-2xl sm:text-3xl font-black text-lavender-900">200 جنيه</span>
+                                    <span class="text-sm text-gray-400 line-through font-bold">320 جنيه</span>
+                                </div>
+                                <p class="text-xs font-bold text-emerald-700">وفّري 120 جنيه لفترة محدودة + الدفع عند الاستلام</p>
+                            </div>
+                        </div>
+                        <span class="bg-blush-100 text-lavender-900 text-xs font-extrabold px-3 py-1.5 rounded-full border border-blush-200 shrink-0">
+                            🔥 الأكثر مبيعاً للبنات
+                        </span>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-1">
+                        <a href="#order-section" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-lavender-900 hover:bg-lavender-700 text-white font-extrabold text-base sm:text-lg px-8 py-4 rounded-2xl shadow-glow transition-all transform hover:-translate-y-1">
+                            <span>اطلبي ستيك Derma Daily الآن</span>
+                            <i class="fa-solid fa-arrow-left text-sm"></i>
+                        </a>
+                        <a href="#ingredients" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-lavender-100 text-lavender-900 border border-lavender-300 font-bold text-base px-6 py-4 rounded-2xl transition-colors">
+                            <span>اعرفي المكونات</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-3 max-w-xl mx-auto lg:mx-0">
+                        <div class="flex items-center justify-center lg:justify-start gap-2 text-xs sm:text-sm font-bold text-lavender-800">
+                            <i class="fa-solid fa-shield-heart text-lavender-500 text-base"></i>
+                            <span>تركيبة طبية لطيفة</span>
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-2 text-xs sm:text-sm font-bold text-lavender-800">
+                            <i class="fa-solid fa-bag-shopping text-lavender-500 text-base"></i>
+                            <span>حجم عملي للشنطة (5g)</span>
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-2 text-xs sm:text-sm font-bold text-lavender-800">
+                            <i class="fa-solid fa-sparkles text-lavender-500 text-base"></i>
+                            <span>لكل أنواع البشرة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Left Column: Realistic Custom CSS/SVG Product Hero Visual -->
+                <div class="lg:col-span-5 flex items-center justify-center relative py-6">
+                    <!-- Main Soft Radial Backdrop Card -->
+                    <div class="relative w-full max-w-[380px] aspect-[4/4.4] rounded-[2.5rem] bg-gradient-to-br from-lavender-200/80 via-white to-blush-100 border-2 border-white shadow-soft flex items-center justify-center p-6">
+                        
+                        <!-- Decorative Circle Ring -->
+                        <div class="absolute inset-6 rounded-[2rem] border border-dashed border-lavender-300/80 pointer-events-none"></div>
+
+                        <!-- Floating Badge 1: Soothes Redness -->
+                        <div class="animate-float absolute -top-4 -right-3 sm:-right-6 bg-white/95 backdrop-blur-md border border-lavender-200 px-3.5 py-2.5 rounded-2xl shadow-lg flex items-center gap-2.5 z-20">
+                            <div class="w-8 h-8 rounded-xl bg-blush-100 text-pink-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-droplet"></i>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-xs font-extrabold text-lavender-900">يهدّئ الاحمرار</p>
+                                <p class="text-[10px] text-lavender-600 font-sansEn font-semibold" dir="ltr">Soothes Redness</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge 2: Dries Pimples -->
+                        <div class="animate-float-delayed absolute top-1/2 -translate-y-1/2 -left-3 sm:-left-7 bg-white/95 backdrop-blur-md border border-lavender-200 px-3.5 py-2.5 rounded-2xl shadow-lg flex items-center gap-2.5 z-20">
+                            <div class="w-8 h-8 rounded-xl bg-lavender-100 text-lavender-700 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-bullseye"></i>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-xs font-extrabold text-lavender-900">يجفف الحبوب</p>
+                                <p class="text-[10px] text-lavender-600 font-sansEn font-semibold" dir="ltr">Targets Acne</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge 3: Prevents Marks -->
+                        <div class="animate-float absolute -bottom-4 right-4 sm:right-6 bg-white/95 backdrop-blur-md border border-lavender-200 px-3.5 py-2.5 rounded-2xl shadow-lg flex items-center gap-2.5 z-20">
+                            <div class="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-xs font-extrabold text-lavender-900">يمنع الآثار الغامقة</p>
+                                <p class="text-[10px] text-lavender-600 font-sansEn font-semibold" dir="ltr">Prevents Dark Marks</p>
+                            </div>
+                        </div>
+
+                        <!-- Realistic Product Composition (Open Stick + Cap) -->
+                        <div class="relative flex items-end justify-center gap-4 mt-4 select-none" dir="ltr">
+                            
+                            <!-- Resting Lavender Cap on Left -->
+                            <div class="w-20 h-14 rounded-t-xl rounded-b-lg stick-cap relative flex flex-col items-center justify-center border-t border-white/40 transform -rotate-3">
+                                <svg class="w-4 h-4 text-lavender-900/80 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                                    <path d="M12 20c0-6-4-11-9-12 0 6 4 11 9 12z"/>
+                                    <path d="M12 20c0-5 3.5-9 8-10 0 5-3.5 9-8 10z"/>
+                                </svg>
+                                <span class="font-brand text-[10px] font-bold text-lavender-900 leading-none">Derma Daily</span>
+                            </div>
+
+                            <!-- Main Open Treatment Stick Tube -->
+                            <div class="flex flex-col items-center drop-shadow-2xl">
+                                <!-- Exposed Cream/Balm Stick Tip -->
+                                <div class="w-24 h-12 rounded-t-2xl stick-balm border-t border-white relative z-10"></div>
+                                <!-- Twist Collar -->
+                                <div class="w-28 h-5 rounded-t-md stick-cylinder border-t border-white/40 z-10"></div>
+                                <!-- Main Tube Body -->
+                                <div class="w-32 h-56 rounded-t-lg rounded-b-2xl stick-cylinder px-3 py-4 flex flex-col items-center justify-between text-center border-t border-white/30 relative">
+                                    <!-- Logo & Name -->
+                                    <div class="flex flex-col items-center mt-1">
+                                        <svg class="w-6 h-6 text-lavender-900 mb-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 20c0-6-4-11-9-12 0 6 4 11 9 12z"/>
+                                            <path d="M12 20c0-5 3.5-9 8-10 0 5-3.5 9-8 10z"/>
+                                        </svg>
+                                        <span class="font-brand text-xl font-bold text-lavender-900 leading-none tracking-tight">Derma</span>
+                                        <span class="font-brand text-xl font-bold text-lavender-900 leading-tight tracking-tight">Daily</span>
+                                    </div>
+
+                                    <!-- Product Subtitle -->
+                                    <div class="my-1">
+                                        <p class="font-sansEn text-[9.5px] font-bold text-lavender-900 leading-tight">Targeted Blemish<br>Treatment Stick</p>
+                                    </div>
+
+                                    <!-- Active Ingredients Label -->
+                                    <div class="border-t border-lavender-900/20 pt-1.5 w-full">
+                                        <p class="font-sansEn text-[7.5px] font-semibold text-lavender-900/90 leading-tight">
+                                            Salicylic Acid + Tea Tree Oil<br>+ Niacinamide (B3)
+                                        </p>
+                                    </div>
+
+                                    <!-- Slogan Pill & Weight -->
+                                    <div class="w-full flex flex-col items-center gap-1.5 mb-0.5">
+                                        <span class="bg-lavender-900 text-white font-sansEn text-[8px] font-semibold px-3 py-0.5 rounded-full tracking-wider">
+                                            Calm • Dry • Clear
+                                        </span>
+                                        <span class="font-sansEn text-[9px] font-bold text-lavender-900">5 g e</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Problem & Solution Section -->
+    <section id="problem-solution" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block bg-lavender-100 text-lavender-700 text-xs sm:text-sm font-extrabold px-4 py-1.5 rounded-full mb-3">
+                    فاهمين معاناتك كويس! 💜
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-black text-lavender-900 leading-snug">
+                    ليه الحبوب بتبوظ يومك؟ وإزاي <span class="font-brand text-lavender-600">Derma Daily</span> بيحلها؟
+                </h2>
+                <p class="text-lavender-800/80 mt-3 text-sm sm:text-base font-medium">
+                    كلنا بنمر بالموقف ده: صحيتي الصبح وعندك جامعة، شغل، أو مناسبة مهمة.. وفجأة ظهرت حباية حمراء ومؤلمة!
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                <!-- The Problem Card -->
+                <div class="bg-blush-50 border border-blush-200 rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 bg-white text-rose-600 font-extrabold text-sm px-4 py-1.5 rounded-full shadow-sm mb-6">
+                            <i class="fa-solid fa-circle-xmark"></i>
+                            <span>المشاكل التقليدية مع الحبوب</span>
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3.5">
+                                <span class="w-7 h-7 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">1</span>
+                                <div>
+                                    <h3 class="font-bold text-lavender-900 text-base">لمس الحبوب بالإيد ونقل البكتيريا</h3>
+                                    <p class="text-sm text-lavender-800/80 mt-1">وضع الكريمات بالصوابع بينقل بكتيريا أكتر للحباية ويزود التهابها وحجمها.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                                <span class="w-7 h-7 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">2</span>
+                                <div>
+                                    <h3 class="font-bold text-lavender-900 text-base">جفاف وتقشير باقي الوش</h3>
+                                    <p class="text-sm text-lavender-800/80 mt-1">المستحضرات القوية بتتوزع عشوائي وتسبب جفاف والتهاب للجلد السليم حوالين الحباية.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                                <span class="w-7 h-7 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">3</span>
+                                <div>
+                                    <h3 class="font-bold text-lavender-900 text-base">الآثار والبقع الغامقة بعد ما تروح</h3>
+                                    <p class="text-sm text-lavender-800/80 mt-1">حتى بعد ما الحباية تختفي، بتسيب بقعة بنية غامقة تفضل شهور مضايقاكي.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- The Solution Card -->
+                <div class="bg-gradient-to-br from-lavender-900 to-lavender-700 text-white rounded-3xl p-6 sm:p-8 shadow-glow flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -bottom-12 -left-12 w-48 h-48 bg-lavender-400/20 rounded-full blur-2xl pointer-events-none"></div>
+                    <div>
+                        <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm text-white font-extrabold text-sm px-4 py-1.5 rounded-full mb-6">
+                            <i class="fa-solid fa-circle-check text-emerald-300"></i>
+                            <span>الحل الذكي من Derma Daily</span>
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3.5">
+                                <span class="w-7 h-7 rounded-full bg-emerald-400/20 text-emerald-300 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                                <div>
+                                    <h3 class="font-bold text-white text-base">تطبيق مباشر ونظيف 100% بدون لمس</h3>
+                                    <p class="text-sm text-lavender-100/90 mt-1">تصميم الستيك العملي بيخليكي تحطي العلاج على الحباية مباشرة في ثانية بدون أي تلوث.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                                <span class="w-7 h-7 rounded-full bg-emerald-400/20 text-emerald-300 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                                <div>
+                                    <h3 class="font-bold text-white text-base">استهداف دقيق للحبة فقط</h3>
+                                    <p class="text-sm text-lavender-100/90 mt-1">بيشتغل على مكان الحباية بس، فيجففها ويهدّي احمرارها من غير ما يأثر على نعومة باقي بشرتك.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3.5">
+                                <span class="w-7 h-7 rounded-full bg-emerald-400/20 text-emerald-300 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                                <div>
+                                    <h3 class="font-bold text-white text-base">حماية مزدوجة من التصبغات</h3>
+                                    <p class="text-sm text-lavender-100/90 mt-1">بفضل النياسيناميد B3، بيهدّي الالتهاب بدري ويمنع تكوّن أي آثار غامقة مكان الحباية.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8 pt-4 border-t border-white/15 flex items-center justify-between">
+                        <span class="text-xs sm:text-sm text-lavender-200 font-semibold">حجم صغير 5g يناسب شنطتك في أي مكان</span>
+                        <a href="#order-section" class="bg-white text-lavender-900 hover:bg-lavender-100 text-xs sm:text-sm font-extrabold px-4 py-2 rounded-xl transition-colors">
+                            جربيه دلوقتي
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Key Benefits Grid -->
+    <section id="benefits" class="py-16 sm:py-24 bg-lavender-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="inline-block bg-white border border-lavender-200 text-lavender-700 text-xs sm:text-sm font-extrabold px-4 py-1.5 rounded-full mb-3">
+                    4 أسباب تخليه أساسي في شنطتك ✨
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-black text-lavender-900">
+                    ليه البنات بتحب ستيك <span class="font-brand text-lavender-600">Derma Daily</span>؟
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Benefit 1 -->
+                <div class="group bg-white rounded-3xl p-6 border border-lavender-200/80 shadow-soft hover:shadow-glow hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-lavender-100 text-lavender-700 group-hover:bg-lavender-600 group-hover:text-white flex items-center justify-center text-2xl mb-5 transition-colors">
+                        <i class="fa-solid fa-crosshairs"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-lavender-900 mb-2">استهداف دقيق للحبوب</h3>
+                    <p class="text-sm text-lavender-800/80 leading-relaxed">
+                        يستهدف الحبوب النشطة ويقلل من حجمها وتورمها بسرعة ملحوظة دون أن يسبب جفاف لباقي الوجه.
+                    </p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="group bg-white rounded-3xl p-6 border border-lavender-200/80 shadow-soft hover:shadow-glow hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-blush-100 text-pink-600 group-hover:bg-pink-500 group-hover:text-white flex items-center justify-center text-2xl mb-5 transition-colors">
+                        <i class="fa-solid fa-feather-pointed"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-lavender-900 mb-2">تهدئة فورية للاحمرار</h3>
+                    <p class="text-sm text-lavender-800/80 leading-relaxed">
+                        يخفف الشعور بالألم والالتهاب والاحمرار المزعج فور وضعه بفضل خلاصة شجرة الشاي المهدئة.
+                    </p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="group bg-white rounded-3xl p-6 border border-lavender-200/80 shadow-soft hover:shadow-glow hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white flex items-center justify-center text-2xl mb-5 transition-colors">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-lavender-900 mb-2">حماية من الآثار الغامقة</h3>
+                    <p class="text-sm text-lavender-800/80 leading-relaxed">
+                        مدعم بفيتامين B3 لمنع تكوّن البقع الداكنة والتصبغات التي تتركها الحبوب بعد اختفائها.
+                    </p>
+                </div>
+
+                <!-- Benefit 4 -->
+                <div class="group bg-white rounded-3xl p-6 border border-lavender-200/80 shadow-soft hover:shadow-glow hover:-translate-y-1.5 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 group-hover:bg-amber-500 group-hover:text-white flex items-center justify-center text-2xl mb-5 transition-colors">
+                        <i class="fa-solid fa-wand-sparkles"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-lavender-900 mb-2">عملي في أي مكان (5g)</h3>
+                    <p class="text-sm text-lavender-800/80 leading-relaxed">
+                        عبوة ستيك دوّارة أنيقة وخفيفة تتحط في أصغر شنطة، للاستخدام السريع في الجامعة أو الشغل بدون فوضى.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Science-Backed Ingredients Section -->
+    <section id="ingredients" class="py-16 sm:py-24 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block bg-lavender-100 text-lavender-700 text-xs sm:text-sm font-extrabold px-4 py-1.5 rounded-full mb-3">
+                    علم العناية بالبشرة 🔬
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-black text-lavender-900">
+                    تركيبة ثلاثية فعالة.. لطيفة على بشرتك
+                </h2>
+                <p class="text-lavender-800/80 mt-3 text-sm sm:text-base font-medium">
+                    جمعنا أقوى 3 مكونات يوصي بها أطباء الجلدية لعلاج الحبوب في ستيك واحد متوازن بدون قسوة على البشرة.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Ingredient 1: Salicylic Acid -->
+                <div class="bg-gradient-to-b from-lavender-100/70 to-white border border-lavender-200 rounded-3xl p-7 text-center shadow-soft relative">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-white border border-lavender-200 shadow-sm flex items-center justify-center text-lavender-600 text-2xl mb-5">
+                        <i class="fa-solid fa-atom"></i>
+                    </div>
+                    <span class="inline-block font-sansEn text-xs font-bold text-lavender-600 bg-lavender-100 px-3 py-1 rounded-full mb-2" dir="ltr">Salicylic Acid (BHA)</span>
+                    <h3 class="text-xl font-black text-lavender-900 mb-3">حمض الساليسيليك</h3>
+                    <p class="text-sm text-lavender-800/85 leading-relaxed">
+                        يتغلغل داخل المسام المسدودة ليذيب الدهون الزائدة والشوائب، ويجفف الحباية من جذورها بسرعة وأمان.
+                    </p>
+                </div>
+
+                <!-- Ingredient 2: Tea Tree Oil -->
+                <div class="bg-gradient-to-b from-emerald-50/70 to-white border border-emerald-200/80 rounded-3xl p-7 text-center shadow-soft relative">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-white border border-emerald-200 shadow-sm flex items-center justify-center text-emerald-600 text-2xl mb-5">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <span class="inline-block font-sansEn text-xs font-bold text-emerald-700 bg-emerald-100/70 px-3 py-1 rounded-full mb-2" dir="ltr">Pure Tea Tree Oil</span>
+                    <h3 class="text-xl font-black text-lavender-900 mb-3">زيت شجرة الشاي</h3>
+                    <p class="text-sm text-lavender-800/85 leading-relaxed">
+                        مضاد طبيعي قوي للبكتيريا المسببة لحب الشباب، يعمل على تهدئة الالتهاب والاحمرار وتبريد الحباية فوراً.
+                    </p>
+                </div>
+
+                <!-- Ingredient 3: Niacinamide B3 -->
+                <div class="bg-gradient-to-b from-blush-100/70 to-white border border-blush-200 rounded-3xl p-7 text-center shadow-soft relative">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-white border border-blush-200 shadow-sm flex items-center justify-center text-pink-600 text-2xl mb-5">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <span class="inline-block font-sansEn text-xs font-bold text-pink-700 bg-blush-100 px-3 py-1 rounded-full mb-2" dir="ltr">Niacinamide (Vitamin B3)</span>
+                    <h3 class="text-xl font-black text-lavender-900 mb-3">نياسيناميد B3</h3>
+                    <p class="text-sm text-lavender-800/85 leading-relaxed">
+                        يقوّي حاجز البشرة، ينظم إفراز الدهون، ويوحد لون الجلد لمنع ظهور أي بقع أو آثار داكنة بعد اختفاء الحباية.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. How to Use (3 Simple Steps) -->
+    <section id="how-to-use" class="py-16 sm:py-24 bg-lavender-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="inline-block bg-white/15 text-lavender-100 text-xs sm:text-sm font-extrabold px-4 py-1.5 rounded-full mb-3">
+                    في 3 ثواني بس ⏱️
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white">
+                    طريقة الاستخدام البسيطة
+                </h2>
+                <p class="text-lavender-200 mt-3 text-sm sm:text-base">
+                    روتين سريع وعملي يناسب يومك المزدحم بدون خطوات معقدة.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+                <!-- Step 1 -->
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-7 text-center relative">
+                    <div class="w-12 h-12 rounded-2xl bg-lavender-400 text-lavender-950 font-black text-xl flex items-center justify-center mx-auto mb-5 shadow-md">
+                        1
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">نظّفي بشرتك</h3>
+                    <p class="text-sm text-lavender-100/90 leading-relaxed">
+                        اغسلي وجهك بالغسول المناسب وجففيه بلطف بمنشفة نظيفة قبل الاستخدام.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-7 text-center relative">
+                    <div class="w-12 h-12 rounded-2xl bg-lavender-400 text-lavender-950 font-black text-xl flex items-center justify-center mx-auto mb-5 shadow-md">
+                        2
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">مرري الستيك على الحبة</h3>
+                    <p class="text-sm text-lavender-100/90 leading-relaxed">
+                        لفّي قاعدة الستيك برفق ومرريه مباشرة على مكان الحباية فقط بطبقة خفيفة.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-7 text-center relative">
+                    <div class="w-12 h-12 rounded-2xl bg-lavender-400 text-lavender-950 font-black text-xl flex items-center justify-center mx-auto mb-5 shadow-md">
+                        3
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">اتركيه يعمل سحره</h3>
+                    <p class="text-sm text-lavender-100/90 leading-relaxed">
+                        لا يحتاج للشطف. استخدميه من مرة إلى مرتين يومياً (صباحاً ومساءً) لأفضل نتيجة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Social Proof / Customer Reviews -->
+    <section id="reviews" class="py-16 sm:py-24 bg-lavender-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <div class="inline-flex items-center gap-1 text-amber-400 text-base mb-2">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <span class="text-lavender-900 font-extrabold text-sm mr-2">4.9/5 تقييم البنات</span>
+                </div>
+                <h2 class="text-2xl sm:text-4xl font-black text-lavender-900">
+                    تجارب حقيقية لبنات جرّبوا <span class="font-brand text-lavender-600">Derma Daily</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Review 1 -->
+                <div class="bg-white rounded-3xl p-6 border border-lavender-200/80 shadow-soft flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-amber-400 text-xs gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full">
+                                <i class="fa-solid fa-circle-check"></i> مشترية مؤكدة
+                            </span>
+                        </div>
+                        <p class="text-sm text-lavender-800 leading-relaxed font-medium mb-6">
+                            "بجد منقذ! طلعتلي حباية كبيرة قبل خطوبة صاحبتي بيومين، حطيته بالليل والصبح الاحمرار كان اختفى تقريباً وحجمها قل النص، والأحلى إنه مبيقشرش الوش."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-lavender-100">
+                        <div class="w-10 h-10 rounded-full bg-lavender-200 text-lavender-900 font-extrabold flex items-center justify-center text-sm">
+                            س
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lavender-900 text-sm">سارة محمود</h4>
+                            <p class="text-xs text-lavender-600">القاهرة - بشرة مختلطة</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white rounded-3xl p-6 border border-lavender-200/80 shadow-soft flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-amber-400 text-xs gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full">
+                                <i class="fa-solid fa-circle-check"></i> مشترية مؤكدة
+                            </span>
+                        </div>
+                        <p class="text-sm text-lavender-800 leading-relaxed font-medium mb-6">
+                            "أكتر حاجة عجبتني فكرة الستيك نفسه! في شنطتي طول اليوم في الجامعة، أول ما أحس بحباية بدأت تطلع بحط منه على طول ومبتكملش ولا بتسيب أثر غامق زي الأول."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-lavender-100">
+                        <div class="w-10 h-10 rounded-full bg-blush-200 text-lavender-900 font-extrabold flex items-center justify-center text-sm">
+                            ن
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lavender-900 text-sm">نوران طارق</h4>
+                            <p class="text-xs text-lavender-600">الإسكندرية - بشرة دهنية</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white rounded-3xl p-6 border border-lavender-200/80 shadow-soft flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex text-amber-400 text-xs gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full">
+                                <i class="fa-solid fa-circle-check"></i> مشترية مؤكدة
+                            </span>
+                        </div>
+                        <p class="text-sm text-lavender-800 leading-relaxed font-medium mb-6">
+                            "سعره ممتاز جداً مقارنة بمنتجات مستوردة بـ 600 و 700 جنيه، وريحته هادية ولطيف على بشرتي الحساسة. طلبت عرض العبوتين ليا ولأختي ووصلنا تاني يوم."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-lavender-100">
+                        <div class="w-10 h-10 rounded-full bg-lavender-300 text-lavender-900 font-extrabold flex items-center justify-center text-sm">
+                            م
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lavender-900 text-sm">مريم عادل</h4>
+                            <p class="text-xs text-lavender-600">المنصورة - بشرة حساسة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Interactive Order Form & Bundle Selector (High-Converting Checkout Section) -->
+    <section id="order-section" class="py-16 sm:py-24 bg-gradient-to-b from-white to-lavender-100/70">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="inline-block bg-blush-100 text-lavender-900 border border-blush-200 text-xs sm:text-sm font-extrabold px-4 py-1.5 rounded-full mb-3">
+                    اطلبي الآن والدفع عند الاستلام 🛍️
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-black text-lavender-900">
+                    احجزي ستيك <span class="font-brand text-lavender-600">Derma Daily</span> قبل نفاد الكمية
+                </h2>
+                <p class="text-lavender-800/80 mt-2 text-sm sm:text-base font-medium">
+                    اختاري العرض المناسب ليكي وسجّلي بياناتك وهنتواصل معاكي لتأكيد الأوردر فوراً.
+                </p>
+            </div>
+
+            <div class="bg-white rounded-[2rem] border border-lavender-200 shadow-soft p-6 sm:p-10">
+                <form id="checkout-form" class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    
+                    <!-- Right Side: Bundle Selection & Form Inputs -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <!-- Step 1: Choose Bundle -->
+                        <div>
+                            <label class="block text-base font-extrabold text-lavender-900 mb-3">
+                                1. اختاري الباقة المناسبة ليكي:
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                <!-- Option 1: Single Pack -->
+                                <label class="bundle-card cursor-pointer relative rounded-2xl border-2 border-lavender-500 bg-lavender-50/70 p-4 transition-all" data-price="200" data-name="عبوة واحدة (5g)">
+                                    <input type="radio" name="bundle" value="single" class="sr-only" checked>
+                                    <div class="flex items-start justify-between">
+                                        <div>
+                                            <span class="block font-extrabold text-lavender-900 text-base">عبوة واحدة (5g)</span>
+                                            <span class="text-xs text-lavender-700 font-semibold">تكفي لفترة طويلة</span>
+                                        </div>
+                                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-lavender-600 bg-lavender-600 flex items-center justify-center text-white text-[10px]">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+                                    </div>
+                                    <div class="mt-3 flex items-baseline gap-2">
+                                        <span class="text-xl font-black text-lavender-900">200 جنيه</span>
+                                        <span class="text-xs text-gray-400 line-through font-bold">320 ج.م</span>
+                                    </div>
+                                </label>
+
+                                <!-- Option 2: Duo Bundle -->
+                                <label class="bundle-card cursor-pointer relative rounded-2xl border-2 border-lavender-200 bg-white hover:border-lavender-400 p-4 transition-all" data-price="360" data-name="عرض الصحاب (عبوتين 5g × 2)">
+                                    <input type="radio" name="bundle" value="duo" class="sr-only">
+                                    <span class="absolute -top-3 left-3 bg-gradient-to-l from-lavender-700 to-pink-600 text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full shadow-sm">
+                                        الأكثر طلباً 🔥
+                                    </span>
+                                    <div class="flex items-start justify-between">
+                                        <div>
+                                            <span class="block font-extrabold text-lavender-900 text-base">عرض الصحاب (عبوتين)</span>
+                                            <span class="text-xs text-emerald-700 font-bold">وفّري 40 جنيه فوراً!</span>
+                                        </div>
+                                        <div class="check-indicator w-5 h-5 rounded-full border-2 border-lavender-300 bg-white flex items-center justify-center text-white text-[10px]">
+                                            <i class="fa-solid fa-check"></i>
+                                        </div>
+                                    </div>
+                                    <div class="mt-3 flex items-baseline gap-2">
+                                        <span class="text-xl font-black text-lavender-900">360 جنيه</span>
+                                        <span class="text-xs text-gray-400 line-through font-bold">400 ج.م</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Customer Details -->
+                        <div class="space-y-4">
+                            <label class="block text-base font-extrabold text-lavender-900">
+                                2. بيانات التوصيل:
+                            </label>
+
+                            <!-- Full Name -->
+                            <div>
+                                <label for="customer-name" class="block text-xs font-bold text-lavender-800 mb-1.5">الاسم بالكامل *</label>
+                                <input type="text" id="customer-name" required placeholder="مثال: سارة أحمد محمود"
+                                    class="w-full rounded-xl border border-lavender-200 bg-lavender-50/40 px-4 py-3 text-sm font-medium text-lavender-900 focus:border-lavender-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-lavender-200 transition-all">
+                            </div>
+
+                            <!-- Phone & Governorate Row -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="customer-phone" class="block text-xs font-bold text-lavender-800 mb-1.5">رقم الموبايل (واتساب) *</label>
+                                    <input type="tel" id="customer-phone" required placeholder="01xxxxxxxxx" dir="ltr"
+                                        class="w-full text-right rounded-xl border border-lavender-200 bg-lavender-50/40 px-4 py-3 text-sm font-medium text-lavender-900 focus:border-lavender-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-lavender-200 transition-all">
+                                </div>
+
+                                <div>
+                                    <label for="customer-gov" class="block text-xs font-bold text-lavender-800 mb-1.5">المحافظة *</label>
+                                    <select id="customer-gov" required
+                                        class="w-full rounded-xl border border-lavender-200 bg-lavender-50/40 px-4 py-3 text-sm font-medium text-lavender-900 focus:border-lavender-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-lavender-200 transition-all">
+                                        <option value="" disabled selected>اختاري المحافظة...</option>
+                                        <option value="القاهرة" data-shipping="45">القاهرة (شحن 45 ج.م)</option>
+                                        <option value="الجيزة" data-shipping="45">الجيزة (شحن 45 ج.م)</option>
+                                        <option value="الإسكندرية" data-shipping="50">الإسكندرية (شحن 50 ج.م)</option>
+                                        <option value="الدقهلية" data-shipping="55">الدقهلية (شحن 55 ج.م)</option>
+                                        <option value="الشرقية" data-shipping="55">الشرقية (شحن 55 ج.م)</option>
+                                        <option value="الغربية" data-shipping="55">الغربية (شحن 55 ج.م)</option>
+                                        <option value="المنوفية" data-shipping="55">المنوفية (شحن 55 ج.م)</option>
+                                        <option value="القليوبية" data-shipping="50">القليوبية (شحن 50 ج.م)</option>
+                                        <option value="البحيرة" data-shipping="55">البحيرة (شحن 55 ج.م)</option>
+                                        <option value="كفر الشيخ" data-shipping="55">كفر الشيخ (شحن 55 ج.م)</option>
+                                        <option value="دمياط" data-shipping="55">دمياط (شحن 55 ج.م)</option>
+                                        <option value="بورسعيد" data-shipping="55">بورسعيد (شحن 55 ج.م)</option>
+                                        <option value="الإسماعيلية" data-shipping="55">الإسماعيلية (شحن 55 ج.م)</option>
+                                        <option value="السويس" data-shipping="55">السويس (شحن 55 ج.م)</option>
+                                        <option value="الفيوم" data-shipping="60">الفيوم (شحن 60 ج.م)</option>
+                                        <option value="بني سويف" data-shipping="60">بني سويف (شحن 60 ج.م)</option>
+                                        <option value="المنيا" data-shipping="65">المنيا (شحن 65 ج.م)</option>
+                                        <option value="أسيوط" data-shipping="65">أسيوط (شحن 65 ج.م)</option>
+                                        <option value="سوهاج" data-shipping="65">سوهاج (شحن 65 ج.م)</option>
+                                        <option value="قنا" data-shipping="70">قنا (شحن 70 ج.م)</option>
+                                        <option value="الأقصر" data-shipping="70">الأقصر (شحن 70 ج.م)</option>
+                                        <option value="أسوان" data-shipping="70">أسوان (شحن 70 ج.م)</option>
+                                        <option value="البحر الأحمر" data-shipping="75">البحر الأحمر (شحن 75 ج.م)</option>
+                                        <option value="مطروح" data-shipping="75">مطروح (شحن 75 ج.م)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Detailed Address -->
+                            <div>
+                                <label for="customer-address" class="block text-xs font-bold text-lavender-800 mb-1.5">العنوان بالتفصيل (المنطقة - الشارع - رقم العمارة) *</label>
+                                <textarea id="customer-address" rows="2" required placeholder="مثال: مدينة نصر، شارع عباس العقاد، عمارة 15، الدور الرابع"
+                                    class="w-full rounded-xl border border-lavender-200 bg-lavender-50/40 px-4 py-3 text-sm font-medium text-lavender-900 focus:border-lavender-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-lavender-200 transition-all"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Left Side: Live Order Summary Box -->
+                    <div class="lg:col-span-5 flex flex-col justify-between bg-lavender-50 border border-lavender-200 rounded-3xl p-6">
+                        <div>
+                            <h3 class="text-lg font-black text-lavender-900 pb-4 border-b border-lavender-200 flex items-center justify-between">
+                                <span>ملخص طلبك</span>
+                                <span class="font-brand text-sm text-lavender-600" dir="ltr">Derma Daily</span>
+                            </h3>
+
+                            <div class="py-5 space-y-3.5 text-sm">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-lavender-800 font-semibold">الباقة المختارة:</span>
+                                    <span id="summary-bundle-name" class="font-extrabold text-lavender-900">عبوة واحدة (5g)</span>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-lavender-800 font-semibold">سعر المنتج:</span>
+                                    <span id="summary-subtotal" class="font-extrabold text-lavender-900">200 جنيه</span>
+                                </div>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-lavender-800 font-semibold">مصاريف الشحن:</span>
+                                    <span id="summary-shipping" class="font-bold text-lavender-700">تُحدد باختيار المحافظة</span>
+                                </div>
+                                <div class="pt-3 border-t border-lavender-200 flex items-center justify-between">
+                                    <span class="text-base font-extrabold text-lavender-900">الإجمالي المطلوب:</span>
+                                    <span id="summary-total" class="text-2xl font-black text-lavender-900">200 جنيه</span>
+                                </div>
+                            </div>
+
+                            <!-- Cash on Delivery Badge -->
+                            <div class="bg-white border border-emerald-200 rounded-2xl p-3.5 flex items-center gap-3 mb-6">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 text-lg">
+                                    <i class="fa-solid fa-hand-holding-dollar"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-extrabold text-lavender-900">الدفع نقداً عند الاستلام (COD)</p>
+                                    <p class="text-[11px] text-lavender-700">افحصي الأوردر عند الاستلام قبل الدفع للمندوب</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div>
+                            <button type="submit" class="w-full bg-lavender-900 hover:bg-lavender-700 text-white font-extrabold text-base sm:text-lg py-4 px-6 rounded-2xl shadow-glow transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2.5">
+                                <i class="fa-solid fa-bag-shopping"></i>
+                                <span>تأكيد الطلب الآن</span>
+                            </button>
+                            <p class="text-center text-[11px] text-lavender-600 font-semibold mt-3">
+                                🔒 بياناتك آمنة تماماً وتُستخدم لتوصيل الطلب فقط
+                            </p>
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FAQ Accordion Section -->
+    <section id="faq" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="inline-block bg-lavender-100 text-lavender-700 text-xs sm:text-sm font-extrabold px-4 py-1.5 rounded-full mb-3">
+                    إجابات واضحة 💬
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-black text-lavender-900">
+                    الأسئلة الشائعة
+                </h2>
+            </div>
+
+            <div class="space-y-4" id="faq-container">
+                <!-- FAQ 1 -->
+                <div class="faq-item border border-lavender-200 rounded-2xl bg-lavender-50/40 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-right font-extrabold text-lavender-900 text-base hover:bg-lavender-100/50 transition-colors">
+                        <span>هل ستيك Derma Daily يناسب البشرة الحساسة؟</span>
+                        <i class="fa-solid fa-chevron-down text-lavender-500 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5 text-sm text-lavender-800/90 leading-relaxed border-t border-lavender-100 pt-3">
+                        نعم، تركيبة Derma Daily مصممة بتوازن دقيق يجمع بين المكونات المعالجة للحبوب والمكونات المهدئة مثل النياسيناميد وزيت شجرة الشاي، كما أنه يُوضع على الحباية فقط وليس كامل الوجه مما يجعله لطيفاً ومناسباً للبشرة الحساسة والمختلطة والدهنية.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item border border-lavender-200 rounded-2xl bg-lavender-50/40 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-right font-extrabold text-lavender-900 text-base hover:bg-lavender-100/50 transition-colors">
+                        <span>هل ينفع أستخدمه تحت الميك أب؟</span>
+                        <i class="fa-solid fa-chevron-down text-lavender-500 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5 text-sm text-lavender-800/90 leading-relaxed border-t border-lavender-100 pt-3">
+                        أكيد! قوام الستيك خفيف وشفاف وبيمتصه الجلد بسرعة بدون ما يسيب طبقة دهنية أو تكتلات. تقدري تحطي لمسة خفيفة على الحباية، تستني دقيقتين لحد ما تنشف، وبعدها تحطي الميك أب أو الصن بلوك عادي جداً.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item border border-lavender-200 rounded-2xl bg-lavender-50/40 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-right font-extrabold text-lavender-900 text-base hover:bg-lavender-100/50 transition-colors">
+                        <span>النتيجة بتبان بعد قد إيه من الاستخدام؟</span>
+                        <i class="fa-solid fa-chevron-down text-lavender-500 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5 text-sm text-lavender-800/90 leading-relaxed border-t border-lavender-100 pt-3">
+                        تهدئة الاحمرار والألم بتبدأ خلال ساعات قليلة من أول استخدام. ومع الاستمرار مرتين يومياً، بتلاحظي إن الحباية جفّت وحجمها صغر بشكل واضح خلال 24 إلى 48 ساعة.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item border border-lavender-200 rounded-2xl bg-lavender-50/40 overflow-hidden">
+                    <button type="button" class="faq-trigger w-full flex items-center justify-between p-5 text-right font-extrabold text-lavender-900 text-base hover:bg-lavender-100/50 transition-colors">
+                        <span>إزاي بيمنع الآثار والتصبغات الغامقة؟</span>
+                        <i class="fa-solid fa-chevron-down text-lavender-500 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden px-5 pb-5 text-sm text-lavender-800/90 leading-relaxed border-t border-lavender-100 pt-3">
+                        الآثار الغامقة بتحصل بسبب التهاب الحباية لفترة طويلة أو لمسها. Derma Daily بيحتوي على <strong>النياسيناميد (فيتامين B3)</strong> اللي بيهدئ الالتهاب بدري ويقلل من نشاط صبغة الميلانين مكان الحباية، فبتختفي من غير ما تسيب بقعة داكنة.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Footer -->
+    <footer class="bg-lavender-950 text-lavender-200 pt-14 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <!-- Brand Col -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center text-lavender-300">
+                            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 20c0-6-4-11-9-12 0 6 4 11 9 12z"/>
+                                <path d="M12 20c0-5 3.5-9 8-10 0 5-3.5 9-8 10z"/>
+                            </svg>
+                        </div>
+                        <span class="font-brand text-2xl font-bold text-white" dir="ltr">Derma Daily</span>
+                    </div>
+                    <p class="text-sm text-lavender-300/90 leading-relaxed max-w-sm">
+                        حلول عناية يومية ذكية ولطيفة مصممة خصيصاً لبشرة البنات، علشان تكوني واثقة في بشرتك كل يوم.
+                    </p>
+                    <p class="font-sansEn text-xs font-semibold text-lavender-400" dir="ltr">Calm. Dry. Clear.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-extrabold text-base mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#benefits" class="hover:text-white transition-colors">مميزات المنتج</a></li>
+                        <li><a href="#ingredients" class="hover:text-white transition-colors">المكونات الفعالة</a></li>
+                        <li><a href="#how-to-use" class="hover:text-white transition-colors">طريقة الاستخدام</a></li>
+                        <li><a href="#reviews" class="hover:text-white transition-colors">آراء البنات</a></li>
+                        <li><a href="#order-section" class="hover:text-white transition-colors">اطلبيه الآن</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support & WhatsApp -->
+                <div>
+                    <h4 class="text-white font-extrabold text-base mb-4">خدمة العملاء والدعم</h4>
+                    <p class="text-sm text-lavender-300/90 mb-4 leading-relaxed">
+                        عندك استفسار عن المنتج أو حالة أوردرك؟ فريقنا جاهز يرد عليكي على واتساب.
+                    </p>
+                    <a href="#order-section" class="inline-flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm px-5 py-3 rounded-2xl transition-colors shadow-md">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>تواصلي معنا عبر واتساب</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-lavender-400">
+                <p>© 2026 Derma Daily Egypt. جميع الحقوق محفوظة.</p>
+                <p>شحن سريع لجميع محافظات مصر • الدفع عند الاستلام</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile Bottom CTA Bar -->
+    <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white/95 backdrop-blur-md border-t border-lavender-200 px-4 py-3 shadow-[0_-8px_20px_rgba(59,40,76,0.08)]">
+        <div class="flex items-center justify-between gap-3">
+            <div>
+                <div class="flex items-baseline gap-1.5">
+                    <span class="text-lg font-black text-lavender-900">200 جنيه</span>
+                    <span class="text-xs text-gray-400 line-through">320 ج.م</span>
+                </div>
+                <span class="block text-[11px] font-bold text-emerald-700">الدفع عند الاستلام</span>
+            </div>
+            <a href="#order-section" class="bg-lavender-900 active:bg-lavender-700 text-white font-extrabold text-sm px-6 py-3 rounded-xl shadow-md flex items-center gap-2">
+                <span>اطلبيه الآن</span>
+                <i class="fa-solid fa-arrow-left text-xs"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Custom Order Confirmation Modal (Replaces alert()) -->
+    <div id="confirmation-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-lavender-950/60 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 text-center shadow-2xl border border-lavender-200 relative transform transition-all">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto mb-4">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3 class="text-2xl font-black text-lavender-900 mb-2">تم استلام طلبك بنجاح! 🎉</h3>
+            <p class="text-sm text-lavender-800/85 mb-5 leading-relaxed">
+                شكراً لثقتك في <strong class="font-brand text-lavender-900">Derma Daily</strong> يا <span id="modal-customer-name" class="font-bold text-lavender-900"></span>! هنتواصل معاكي على واتساب/موبايل خلال ساعات لتأكيد الأوردر.
+            </p>
+
+            <!-- Order Receipt Box -->
+            <div class="bg-lavender-50 border border-lavender-200 rounded-2xl p-4 text-right space-y-2 text-xs sm:text-sm mb-6">
+                <div class="flex justify-between">
+                    <span class="text-lavender-700">رقم الطلب:</span>
+                    <span id="modal-order-id" class="font-extrabold text-lavender-900" dir="ltr">#DD-8492</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-lavender-700">الباقة:</span>
+                    <span id="modal-bundle" class="font-bold text-lavender-900">عبوة واحدة (5g)</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-lavender-700">المحافظة:</span>
+                    <span id="modal-gov" class="font-bold text-lavender-900">القاهرة</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-lavender-700">موعد التوصيل المتوقع:</span>
+                    <span class="font-bold text-emerald-700">خلال 2 - 4 أيام عمل</span>
+                </div>
+                <div class="pt-2 border-t border-lavender-200 flex justify-between text-base">
+                    <span class="font-extrabold text-lavender-900">الإجمالي عند الاستلام:</span>
+                    <span id="modal-total" class="font-black text-lavender-900">245 جنيه</span>
+                </div>
+            </div>
+
+            <button id="close-modal-btn" type="button" class="w-full bg-lavender-900 hover:bg-lavender-700 text-white font-extrabold py-3.5 rounded-2xl transition-colors">
+                تم، شكراً ليكم 💜
+            </button>
+        </div>
+    </div>
+
+    <!-- Custom Validation Message Toast (Replaces alert()) -->
+    <div id="validation-toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden bg-rose-600 text-white text-sm font-bold px-5 py-3 rounded-2xl shadow-xl items-center gap-2.5">
+        <i class="fa-solid fa-circle-exclamation"></i>
+        <span id="validation-toast-text">يرجى إدخال رقم موبايل مصري صحيح (11 رقم)</span>
+    </div>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Mobile Hamburger Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileNavLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 2. Dynamic Bundle & Shipping Price Calculation
+            const bundleCards = document.querySelectorAll('.bundle-card');
+            const govSelect = document.getElementById('customer-gov');
+            const summaryBundleName = document.getElementById('summary-bundle-name');
+            const summarySubtotal = document.getElementById('summary-subtotal');
+            const summaryShipping = document.getElementById('summary-shipping');
+            const summaryTotal = document.getElementById('summary-total');
+
+            let selectedPrice = 200;
+            let selectedBundleName = 'عبوة واحدة (5g)';
+            let shippingCost = null;
+
+            function updateOrderSummary() {
+                summaryBundleName.textContent = selectedBundleName;
+                summarySubtotal.textContent = `${selectedPrice} جنيه`;
+
+                if (shippingCost !== null) {
+                    summaryShipping.textContent = `${shippingCost} جنيه`;
+                    summaryTotal.textContent = `${selectedPrice + shippingCost} جنيه`;
+                } else {
+                    summaryShipping.textContent = 'تُحدد باختيار المحافظة';
+                    summaryTotal.textContent = `${selectedPrice} جنيه`;
+                }
+            }
+
+            bundleCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    // Reset styles for all cards
+                    bundleCards.forEach(c => {
+                        c.classList.remove('border-lavender-500', 'bg-lavender-50/70');
+                        c.classList.add('border-lavender-200', 'bg-white');
+                        const indicator = c.querySelector('.check-indicator');
+                        indicator.classList.remove('border-lavender-600', 'bg-lavender-600');
+                        indicator.classList.add('border-lavender-300', 'bg-white');
+                    });
+
+                    // Activate clicked card
+                    card.classList.remove('border-lavender-200', 'bg-white');
+                    card.classList.add('border-lavender-500', 'bg-lavender-50/70');
+                    const indicator = card.querySelector('.check-indicator');
+                    indicator.classList.remove('border-lavender-300', 'bg-white');
+                    indicator.classList.add('border-lavender-600', 'bg-lavender-600');
+
+                    selectedPrice = parseInt(card.dataset.price, 10);
+                    selectedBundleName = card.dataset.name;
+                    updateOrderSummary();
+                });
+            });
+
+            govSelect.addEventListener('change', (e) => {
+                const selectedOption = e.target.options[e.target.selectedIndex];
+                if (selectedOption && selectedOption.dataset.shipping) {
+                    shippingCost = parseInt(selectedOption.dataset.shipping, 10);
+                } else {
+                    shippingCost = null;
+                }
+                updateOrderSummary();
+            });
+
+            // 3. FAQ Accordion Interaction
+            const faqTriggers = document.querySelectorAll('.faq-trigger');
+            faqTriggers.forEach(trigger => {
+                trigger.addEventListener('click', () => {
+                    const content = trigger.nextElementSibling;
+                    const icon = trigger.querySelector('i');
+                    const isOpen = !content.classList.contains('hidden');
+
+                    // Close all other items
+                    document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+                    document.querySelectorAll('.faq-trigger i').forEach(i => i.classList.remove('rotate-180'));
+
+                    if (!isOpen) {
+                        content.classList.remove('hidden');
+                        icon.classList.add('rotate-180');
+                    }
+                });
+            });
+
+            // 4. Form Validation & Order Confirmation Modal
+            const checkoutForm = document.getElementById('checkout-form');
+            const confirmationModal = document.getElementById('confirmation-modal');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+            const validationToast = document.getElementById('validation-toast');
+            const validationToastText = document.getElementById('validation-toast-text');
+
+            function showToast(message) {
+                validationToastText.textContent = message;
+                validationToast.classList.remove('hidden');
+                validationToast.classList.add('flex');
+                setTimeout(() => {
+                    validationToast.classList.add('hidden');
+                    validationToast.classList.remove('flex');
+                }, 3500);
+            }
+
+            checkoutForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const name = document.getElementById('customer-name').value.trim();
+                const phone = document.getElementById('customer-phone').value.trim();
+                const gov = govSelect.value;
+                const address = document.getElementById('customer-address').value.trim();
+
+                // Validate Egyptian mobile number (010, 011, 012, 015 + 8 digits)
+                const egyptPhoneRegex = /^01[0125][0-9]{8}$/;
+                if (!egyptPhoneRegex.test(phone)) {
+                    showToast('يرجى إدخال رقم موبايل مصري صحيح مكون من 11 رقم (يبدأ بـ 01)');
+                    document.getElementById('customer-phone').focus();
+                    return;
+                }
+
+                if (!name || !gov || !address) {
+                    showToast('يرجى ملء جميع بيانات التوصيل المطلوبة');
+                    return;
+                }
+
+                // Populate Modal Details
+                const finalShipping = shippingCost || 45;
+                const finalTotal = selectedPrice + finalShipping;
+                const randomOrderNum = Math.floor(1000 + Math.random() * 9000);
+
+                document.getElementById('modal-customer-name').textContent = name.split(' ')[0];
+                document.getElementById('modal-order-id').textContent = `#DD-${randomOrderNum}`;
+                document.getElementById('modal-bundle').textContent = selectedBundleName;
+                document.getElementById('modal-gov').textContent = gov;
+                document.getElementById('modal-total').textContent = `${finalTotal} جنيه مصري`;
+
+                // Show Modal
+                confirmationModal.classList.remove('hidden');
+                confirmationModal.classList.add('flex');
+                checkoutForm.reset();
+                shippingCost = null;
+                updateOrderSummary();
+            });
+
+            closeModalBtn.addEventListener('click', () => {
+                confirmationModal.classList.add('hidden');
+                confirmationModal.classList.remove('flex');
+            });
+
+            confirmationModal.addEventListener('click', (e) => {
+                if (e.target === confirmationModal) {
+                    confirmationModal.classList.add('hidden');
+                    confirmationModal.classList.remove('flex');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
